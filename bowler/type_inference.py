@@ -18,7 +18,7 @@ meaning).  Some obvious examples:
 `1/2` -> Depends on use_py2_division
 
 Even in cases where we don't know the full inputs, we can make some reasonable
-assumptions.  For example when passing `use_py2_division=False,
+assumptions. For example when passing `use_py2_division=False,
 type_for_unknown=InferredType.INT_OR_FLOAT`:
 
 `x+1.0` -> InferredType.FLOAT
@@ -93,7 +93,7 @@ def numeric_expr_type(
         node: A Node or leaf.
         use_py2_division: Whether to use magical python 2 style division.
         type_for_unknown: An InferredType to customize how you wan unknown
-            handled.  Use `INT_OR_FLOAT` if you trust your input to only work
+            handled. Use `INT_OR_FLOAT` if you trust your input to only work
             on numbers, but `UNKNOWN` if you want objects to be an option.
 
     Returns: InferredType
