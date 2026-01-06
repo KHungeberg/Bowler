@@ -85,6 +85,7 @@ def numeric_expr_type(
 ) -> "InferredType":
     """Infer the type of an expression from its literals.
 
+
     We broaden the definition of "literal" a bit to also include calls to
     certain functions like int() and float() where the return type does not
     change based on the arguments.
